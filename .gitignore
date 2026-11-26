@@ -1,0 +1,21 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+build/
+dist/
+credentials/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+.env.*
+!.env.example
+
+# Database
+*.db
+*.sqlite3
+*.sqlite
+
+.DS_Store
